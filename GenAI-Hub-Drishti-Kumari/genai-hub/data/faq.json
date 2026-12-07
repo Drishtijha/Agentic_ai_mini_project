@@ -1,0 +1,110 @@
+[
+  {
+    "question": "What is GenAI Hub?",
+    "category": "Project",
+    "keywords": ["project", "about", "genai hub", "platform"],
+    "answer": "GenAI Hub is a beginner-friendly Generative AI learning platform developed for the MCA first-semester NSQF syllabus. It includes five practical workspaces: AI Tool Explorer, Prompt Engineering Lab, Structured Output Generator, Embedding and Semantic Search, and an AI FAQ Chatbot."
+  },
+  {
+    "question": "Who developed GenAI Hub?",
+    "category": "Project",
+    "keywords": ["student", "developer", "drishti", "roll number"],
+    "answer": "GenAI Hub was developed by Drishti Kumari, Roll Number 26MCAP101N035, MCA first semester, Manav Rachna University."
+  },
+  {
+    "question": "What is generative AI?",
+    "category": "Fundamentals",
+    "keywords": ["genai", "definition", "generate", "content"],
+    "answer": "Generative AI refers to models that create new content—such as text, code, images, or audio—from patterns learned in data. Large language models are a type of generative AI specialised in text."
+  },
+  {
+    "question": "What is prompt engineering?",
+    "category": "Prompting",
+    "keywords": ["prompt", "instruction", "engineering", "clear prompt"],
+    "answer": "Prompt engineering means designing clear, effective instructions for an AI model. Include the task, relevant context, audience, output format, constraints, and examples when useful. Iterate based on the response."
+  },
+  {
+    "question": "What is zero-shot prompting?",
+    "category": "Prompting",
+    "keywords": ["zero shot", "no example", "direct"],
+    "answer": "Zero-shot prompting asks a model to perform a task without providing an example. For example: 'Translate Good morning into Hindi.' It is simple and useful for straightforward tasks."
+  },
+  {
+    "question": "What is one-shot prompting?",
+    "category": "Prompting",
+    "keywords": ["one shot", "single example"],
+    "answer": "One-shot prompting provides one example before the actual task. The example demonstrates the expected format or reasoning pattern, making the response more consistent."
+  },
+  {
+    "question": "What is few-shot prompting?",
+    "category": "Prompting",
+    "keywords": ["few shot", "multiple examples", "examples"],
+    "answer": "Few-shot prompting supplies several examples so the model can infer a pattern. It is helpful for classification, formatting, and specialised styles, but it consumes more tokens than zero-shot prompting."
+  },
+  {
+    "question": "What are embeddings?",
+    "category": "Embeddings",
+    "keywords": ["vector", "embedding", "meaning", "numbers"],
+    "answer": "Embeddings are numerical vector representations of text. The vectors capture semantic patterns so related meanings can be close together. GenAI Hub uses Sentence Transformers all-MiniLM-L6-v2 when installed, with a labelled local fallback for offline demonstrations."
+  },
+  {
+    "question": "How does semantic search work?",
+    "category": "Embeddings",
+    "keywords": ["search", "cosine", "similarity", "ranking"],
+    "answer": "Semantic search embeds the query and documents into vectors, calculates cosine similarity, and ranks documents with the highest scores. Unlike exact keyword matching, it can retrieve content that uses different words with similar meaning."
+  },
+  {
+    "question": "What is cosine similarity?",
+    "category": "Embeddings",
+    "keywords": ["angle", "score", "cosine", "vector"],
+    "answer": "Cosine similarity measures how closely two vectors point in the same direction. A score near 1 indicates high similarity, while a score near 0 indicates low directional similarity. GenAI Hub displays scores from 0 to 1."
+  },
+  {
+    "question": "Why are some responses marked as demo samples?",
+    "category": "Project",
+    "keywords": ["demo", "sample", "api key", "offline"],
+    "answer": "A response is marked as a demo sample when no hosted AI provider is configured. Demo samples are deterministic educational examples, not AI-generated text. Add a Gemini, OpenAI, or Anthropic API key in the backend .env file to enable live responses."
+  },
+  {
+    "question": "How do I enable live AI responses?",
+    "category": "Setup",
+    "keywords": ["api", "key", "gemini", "openai", "anthropic", "setup"],
+    "answer": "Copy .env.example to .env and add at least one provider key, such as GEMINI_API_KEY. Restart Flask. The status indicator will change from Demo mode to Live AI. Never put API keys in frontend JavaScript or commit the .env file to Git."
+  },
+  {
+    "question": "Which technologies does the project use?",
+    "category": "Technology",
+    "keywords": ["stack", "flask", "javascript", "python", "sqlite"],
+    "answer": "The frontend uses HTML5, CSS3, and JavaScript ES6+. The backend uses Python and Flask. AI providers are called through REST APIs. Embeddings use Sentence Transformers, similarity uses scikit-learn, and document vectors are stored in SQLite."
+  },
+  {
+    "question": "Is my data sent to an AI provider?",
+    "category": "Responsible AI",
+    "keywords": ["privacy", "data", "secure", "provider"],
+    "answer": "When live mode is enabled, the text you submit to an AI feature is sent to the selected hosted provider for generation. Document embeddings are calculated locally. Chat history and learning progress stay in your browser. Avoid submitting personal or confidential information."
+  },
+  {
+    "question": "What are the limitations of this project?",
+    "category": "Responsible AI",
+    "keywords": ["limitation", "accuracy", "hallucination", "cost"],
+    "answer": "Hosted models can be costly, rate-limited, or occasionally inaccurate. Demo outputs are not real model responses. The fallback embedding method is not a neural semantic model. The chatbot is a learning aid and should not replace course material or faculty guidance."
+  },
+  {
+    "question": "How can AI help me study for MCA?",
+    "category": "Learning",
+    "keywords": ["study", "student", "revision", "practice"],
+    "answer": "Use AI to explain concepts, generate practice questions, summarise notes, review code, and create revision plans. Verify important answers, ask for step-by-step reasoning, and solve exercises yourself so the tool supports rather than replaces learning."
+  },
+  {
+    "question": "How do I run the project locally?",
+    "category": "Setup",
+    "keywords": ["run", "command", "localhost", "install"],
+    "answer": "From the genai-hub folder, create a virtual environment, install backend/requirements.txt, copy .env.example to .env if needed, and run python -m backend.app. Open http://127.0.0.1:5000. Demo mode works without any API key."
+  },
+  {
+    "question": "What is the proposed future scope?",
+    "category": "Project",
+    "keywords": ["future", "enhancement", "rag", "authentication"],
+    "answer": "Future enhancements include user authentication, multi-user progress storage, retrieval-augmented generation over uploaded PDFs, more AI providers, teacher dashboards, automated tests for every module, and cloud deployment with managed secrets."
+  }
+]

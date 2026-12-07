@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">GenAI Hub data flow diagram</title>
+  <desc id="desc">A user submits input, frontend validation sends JSON to Flask, services process AI or local data, and results return to the interface.</desc>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#8b83a3"/></marker></defs>
+  <rect width="1200" height="680" rx="24" fill="#f8f6ff"/>
+  <text x="60" y="58" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#251d3d">GenAI Hub — Data Flow Diagram</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="430" y="95" width="340" height="62" rx="14" fill="#8b68ed"/><text x="600" y="132" font-size="16" font-weight="700" fill="white">1. User enters prompt / text / query</text>
+    <line x1="600" y1="157" x2="600" y2="195" stroke="#8b83a3" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="430" y="205" width="340" height="62" rx="14" fill="white" stroke="#ddd5f0"/><text x="600" y="232" font-size="15" font-weight="700" fill="#332a4d">2. Frontend validation</text><text x="600" y="252" font-size="12" fill="#7e7791">JavaScript module + shared API helper</text>
+    <line x1="600" y1="267" x2="600" y2="305" stroke="#8b83a3" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="430" y="315" width="340" height="62" rx="14" fill="white" stroke="#ddd5f0"/><text x="600" y="342" font-size="15" font-weight="700" fill="#332a4d">3. Flask route receives JSON</text><text x="600" y="362" font-size="12" fill="#7e7791">Validate fields, lengths, and allowed values</text>
+    <line x1="600" y1="377" x2="600" y2="415" stroke="#8b83a3" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="120" y="450" width="280" height="76" rx="14" fill="#f0ebff"/><text x="260" y="478" font-size="14" font-weight="700" fill="#5e3fc7">4a. AI service</text><text x="260" y="501" font-size="12" fill="#7e7791">Hosted LLM or labelled sample</text>
+    <rect x="460" y="450" width="280" height="76" rx="14" fill="#e5f8f5"/><text x="600" y="478" font-size="14" font-weight="700" fill="#168c80">4b. Embedding service</text><text x="600" y="501" font-size="12" fill="#7e7791">Vectors + cosine similarity</text>
+    <rect x="800" y="450" width="280" height="76" rx="14" fill="#eaf0ff"/><text x="940" y="478" font-size="14" font-weight="700" fill="#4169c9">4c. FAQ service</text><text x="940" y="501" font-size="12" fill="#7e7791">Retrieve FAQ + optional LLM</text>
+    <path d="M600 415 L260 450 M600 415 L600 450 M600 415 L940 450" stroke="#8b83a3" stroke-width="2" fill="none" marker-end="url(#a)"/>
+    <path d="M260 526 L260 565 L600 565 L600 595 M600 526 L600 595 M940 526 L940 565 L600 565" stroke="#8b83a3" stroke-width="2" fill="none" marker-end="url(#a)"/>
+    <rect x="390" y="605" width="420" height="52" rx="13" fill="#332a4d"/><text x="600" y="637" font-size="14" font-weight="700" fill="white">5. JSON response → safe rendering + source badge</text>
+  </g>
+</svg>

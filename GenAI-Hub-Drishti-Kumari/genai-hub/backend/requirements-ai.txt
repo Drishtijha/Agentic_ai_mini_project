@@ -1,0 +1,4 @@
+# Optional neural embeddings. Install after requirements.txt.
+# This downloads PyTorch and the all-MiniLM-L6-v2 model on first use.
+-r requirements.txt
+sentence-transformers>=3.0,<6.0
